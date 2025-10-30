@@ -1,0 +1,55 @@
+*{
+    background-color: black;
+    color: white;
+    padding: 0px;
+    right: 0px;
+}
+.video{
+    width: 100%;
+}
+nav{
+    border: 2px solid lightblue;
+    border-radius: 15px;
+    width: 500px;
+    margin: 10px auto;
+    
+}
+.ne{
+    text-decoration: none;
+}
+.li{
+    display: inline;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px;
+}
+h1{
+    font-family: sans-serif;
+    text-align: center;
+    background: #2A7B9B;
+background: #21db62;
+background: linear-gradient(90deg, rgba(33, 219, 98, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+background-clip: text;
+color: transparent;
+letter-spacing: 2px;;
+}
+.welcome{
+    text-align: center;
+}
+section,
+footer{
+    border: 2px solid lightblue;
+    border-radius: 15px;
+    width: 80%;
+    margin: 10px auto;
+    padding: 20px;
+}
+section:hover, footer:hover{
+    box-shadow:  -10px -10px 10px lightgreen, 10px 10px 10px lightgreen;
+    transition: box-shadow 1.2s;
+}
+.github{
+    text-decoration: none;
+    border: 2px solid lightcyan;
+    background-color: lightgray;
+    color: black
+}
